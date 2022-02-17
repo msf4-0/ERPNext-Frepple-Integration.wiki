@@ -5,7 +5,8 @@
 2. Frepple Custom App to Frepple
 3. Run Frepple Planning algorithm
 4. Frepple to Frepple Custom App 
-5. Create work order and purchase order in ERPNext
+5. More result to view in Frepple custom app
+6. Create work order and purchase order in ERPNext
 
 ### Data Mapping
 ![Frepple Data Mapping](https://user-images.githubusercontent.com/53387856/154397867-05547bcb-6d03-4c24-87f8-a5752d1a77b5.png)
